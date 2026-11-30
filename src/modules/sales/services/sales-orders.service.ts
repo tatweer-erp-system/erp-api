@@ -340,8 +340,7 @@ export class SalesOrdersService {
         // Resolve pricelist
         const pricelistId = (dto.pricelistId ?? existing.pricelistId) as string | null;
         const fiscalPositionId = (dto.fiscalPositionId ?? existing.fiscalPositionId) as
-          | string
-          | null;
+          string | null;
 
         const resolvedLines = await this.applyPricelist(tenantId, pricelistId, dto.lines);
         const taxRemappedLines = await this.applyFiscalPosition(
@@ -351,8 +350,7 @@ export class SalesOrdersService {
         );
 
         const discountType = (dto.discountType ?? existing.discountType) as
-          | SalesDiscountType
-          | undefined;
+          SalesDiscountType | undefined;
         const discountValue = dto.discountValue ?? existing.discountValue;
         const lineCalculations = this.calculateLines(taxRemappedLines, discountType, discountValue);
 

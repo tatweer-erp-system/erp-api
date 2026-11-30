@@ -11,10 +11,7 @@ export interface ConsentRecord {
 }
 
 export type ConsentType =
-  | 'marketing_email'
-  | 'sms_notifications'
-  | 'data_analytics'
-  | 'third_party_sharing';
+  'marketing_email' | 'sms_notifications' | 'data_analytics' | 'third_party_sharing';
 
 export interface AnonymizationResult {
   userId: string;

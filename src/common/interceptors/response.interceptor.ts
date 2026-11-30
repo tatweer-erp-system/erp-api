@@ -17,9 +17,7 @@ export class ResponseInterceptor implements NestInterceptor {
         }
 
         const flattened = this.flattenLocalized(data, lang) as
-          | Record<string, unknown>
-          | null
-          | undefined;
+          Record<string, unknown> | null | undefined;
 
         return {
           success: true,

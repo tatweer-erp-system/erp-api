@@ -128,8 +128,7 @@ export class SequencesService {
 
       // 5. If branch-level, include branch code
       const branchCode = (sequence as unknown as Record<string, unknown>).branchCode as
-        | string
-        | undefined;
+        string | undefined;
       if (branchId && branchCode) {
         return `${prefix}-${branchCode}-${paddedValue}`;
       }

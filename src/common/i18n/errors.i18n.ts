@@ -370,8 +370,7 @@ export const ErrorMessages = {
   RECONCILIATION_NOT_ZERO: {
     en: (diff: number) =>
       `Reconciliation has unresolved difference of ${diff} — must be zero to complete`,
-    ar: (diff: number) =>
-      `المطابقة لديها فارق غير محلول بمقدار ${diff} — يجب أن يكون صفراً للإكمال`,
+    ar: (diff: number) => `المطابقة لديها فارق غير محلول بمقدار ${diff} — يجب أن يكون صفراً للإكمال`,
   },
   RECONCILIATION_ALREADY_COMPLETED: {
     en: () => `Reconciliation is already completed`,
@@ -1140,8 +1139,7 @@ export const ErrorMessages = {
   },
   INVOICE_NO_LINES: {
     en: (id: string) => `Invoice "${id}" has no lines — add at least one line before posting`,
-    ar: (id: string) =>
-      `الفاتورة "${id}" لا تحتوي على بنود — أضف بنداً واحداً على الأقل قبل الترحيل`,
+    ar: (id: string) => `الفاتورة "${id}" لا تحتوي على بنود — أضف بنداً واحداً على الأقل قبل الترحيل`,
   },
   INVOICE_HAS_PAYMENTS: {
     en: (id: string) =>

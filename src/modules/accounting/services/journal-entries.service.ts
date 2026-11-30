@@ -94,8 +94,7 @@ export class JournalEntriesService {
           throw new NotFoundException(msg(ErrorMessages.JOURNAL_SETUP_NOT_FOUND, journalId));
         }
         sequencePrefix = (journal as unknown as Record<string, unknown>).sequencePrefix as
-          | string
-          | null;
+          string | null;
       } else {
         // Try to find a default general journal
         const generalJournal = await this.journalsRepository.findByType(
@@ -303,8 +302,7 @@ export class JournalEntriesService {
         });
         if (journal) {
           sequencePrefix = (journal as unknown as Record<string, unknown>).sequencePrefix as
-            | string
-            | null;
+            string | null;
         }
       }
 
